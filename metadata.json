@@ -1,0 +1,11 @@
+{
+  "name": "Credix - Modern Digital Banking",
+  "description": "Interactive demo site for Credix, a modern multi-currency digital banking experience across web, mobile, and Apple Watch.",
+  "version": "1.0.0",
+  "author": "Viraj Mane",
+  "copyright": "© 2026 Viraj Mane. All rights reserved.",
+  "license": "Apache-2.0",
+  "framework": "Vite + React + TypeScript",
+  "demo": true,
+  "requestFramePermissions": []
+}
